@@ -1,16 +1,25 @@
-## Hi there 👋
+# 🦐 Welcome to ShrimpDev
 
-<!--
-**ShrimpDevelop/ShrimpDevelop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Small studio. Big experiments.**
 
-Here are some ideas to get you started:
+Создаю игры с помощью ИИ, экспериментирую
+с нейросетями и исследую возможности вайбкодинга.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎮 Чем я занимаюсь
+
+- Разработка игр
+- Эксперименты с нейросетями
+- Симуляторы и песочницы
+- Открытые исходники
+
+### 🚧 Первый проект
+
+Симулятор разрушений — скоро!
+
+### 📺 YouTube
+
+[Подписаться на ShrimpDev](https://www.youtube.com/@ShrimpDevelop)
+
+---
+
+🦐 One shrimp. Endless ideas.
